@@ -1,0 +1,24 @@
+a = int(input("enter first value:"))
+b = int(input("enter second value:"))
+op = input(" enter/ choose operator:(+ , - ,* ,/ ,%,//,**):")
+if op == '+':
+    result = a + b
+    print("addition result:", result)
+elif op == '-':
+    result = a - b
+    print("subtraction result:", result)
+elif op == '*':
+    result = a * b
+    print("multiplication result:", result)
+elif op == '/':
+    result = a / b
+    print("division result:", result)
+elif op == '%':
+    result = a % b
+    print("modulus result:", result)
+elif op == '//':
+    result = a // b
+    print("floor division result:", result)
+elif op == '**':
+    result = a ** b
+    print("exponentiation result:", result)
